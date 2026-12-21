@@ -1,4 +1,4 @@
-"""Hitting snooze excuse, first draft after Gemini review.
+"""Hitting snooze excuse, revised after Gemini review.
 
 Gemini's dream diplomacy kept, tightened so the war-crime
 punchline lands inside one breath."""
