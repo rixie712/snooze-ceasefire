@@ -1,12 +1,12 @@
-"""Hitting snooze excuse, revised after Gemini review.
+"""Hitting snooze excuse, Astra-reviewed.
 
-Gemini's dream diplomacy kept, tightened so the war-crime
-punchline lands inside one breath."""
+Astra said the ceasefire metaphor was clever but abstract, so
+the blanket treaty gives an immediate visual excuse instead."""
 
 import os
 
 LINE = (
-    'Please, five more minutes: my subconscious and I just signed a ceasefire, and getting up now would be a war crime against REM.'
+    "Five more minutes - I'm in a hostage negotiation with my blanket, and and my release before sunrise would violate the treaty."
 )
 
 
